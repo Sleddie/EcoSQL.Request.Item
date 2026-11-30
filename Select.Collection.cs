@@ -32,7 +32,6 @@ public static class SelectItemCollection
                 resultCollectionInfoUnit,
                 commandTimeout,
                 cancellationToken,
-                //getCount: collection => collection.Count,
                 queryAdditionalInfo: queryAdditionalInfo);
         }
 
@@ -85,7 +84,6 @@ public static class SelectItemCollection
                 resultCollectionInfoUnit,
                 commandTimeout,
                 cancellationToken,
-                //getCount: collection => collection.Count,
                 queryAdditionalInfo: queryAdditionalInfo);
         }
 
