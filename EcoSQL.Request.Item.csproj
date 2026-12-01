@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <Version>2.0</Version>
     <Authors>Sleddie</Authors>
@@ -13,7 +13,7 @@
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <PackageProjectUrl>https://github.com/Sleddie/EcoSQL.Request</PackageProjectUrl>
     <PackageReleaseNotes># v2.0
-Initial release as a separate package.</PackageReleaseNotes>
+Initial release as a separate package with .NET Standard 2.1 compatibility.</PackageReleaseNotes>
     <PackageTags>sql;query;async;objects;dapper</PackageTags>
   </PropertyGroup>
 
