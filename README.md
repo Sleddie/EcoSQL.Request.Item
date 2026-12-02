@@ -3,7 +3,7 @@
 Provides DbProviderFactory extension methods to query `ICollection<TItem>`.
 
 ### Supported platforms:
-- .NET 10.0
+- .NET Standard 2.1
 
 Depends on [EcoSQL.Request] and [Dapper] packages.
 
