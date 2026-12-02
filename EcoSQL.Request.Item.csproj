@@ -11,10 +11,11 @@
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
-    <PackageProjectUrl>https://github.com/Sleddie/EcoSQL.Request</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/Sleddie/EcoSQL.Request.Item</PackageProjectUrl>
     <PackageReleaseNotes># v2.0
-Initial release as a separate package with .NET Standard 2.1 compatibility.</PackageReleaseNotes>
-    <PackageTags>sql;query;async;objects;dapper</PackageTags>
+Initial release as a separate package, which extends [EcoSQL.Request](https://github.com/Sleddie/EcoSQL.Request) functionality.
+.NET Standard 2.1 compatibility.</PackageReleaseNotes>
+    <PackageTags>sql;query;async;collection</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
