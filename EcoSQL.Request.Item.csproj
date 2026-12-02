@@ -18,11 +18,8 @@ Initial release as a separate package.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="EcoSQL.Request.NET10" Version="2.0.0" />
     <PackageReference Include="Dapper" Version="2.1.100" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="..\EcoSQL.Request\EcoSQL.Request.csproj" />
   </ItemGroup>
 
   <ItemGroup>
