@@ -15,6 +15,7 @@
     <PackageReleaseNotes># v2.0
 Initial release as a separate package.</PackageReleaseNotes>
     <PackageTags>sql;query;async;objects;dapper</PackageTags>
+    <PackageId>$(AssemblyName).NET10</PackageId>
   </PropertyGroup>
 
   <ItemGroup>
