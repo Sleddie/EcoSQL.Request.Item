@@ -18,15 +18,12 @@ Initial release as a separate package with .NET Standard 2.1 compatibility.</Pac
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="EcoSQL.Request" Version="2.0.0" />
     <PackageReference Include="Dapper" Version="2.1.100" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\EcoSQL.Request\EcoSQL.Request.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Update="README.md">
+    <None Include="README.md">
       <PackagePath>\</PackagePath>
       <Pack>True</Pack>
     </None>
