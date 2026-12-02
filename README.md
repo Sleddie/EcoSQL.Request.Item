@@ -1,6 +1,6 @@
 # EcoSQL.Request.Item
 
-Provides DbProviderFactory extension methods to query `ICollection<TItem>`.
+Provides `DbProviderFactory` extension methods to query `ICollection<TItem>`.
 
 ---
 ### Supported platforms:
