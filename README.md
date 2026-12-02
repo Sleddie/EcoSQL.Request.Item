@@ -10,7 +10,7 @@ Provides DbProviderFactory extension methods to query `ICollection<TItem>`.
 | Package | Version |
 |---|---:|
 | [EcoSQL.Request.NET10](https://www.nuget.org/packages/EcoSQL.Request.NET10/2.0.0) | 2.0.0 |
-| [Dapper](https://www.nuget.org/packages/Dapper/2.1.100) | 2.0.0 |
+| [Dapper](https://www.nuget.org/packages/Dapper/2.1.100) | 2.1.100 |
 
 ---
 ### License
