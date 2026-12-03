@@ -1,7 +1,7 @@
 # EcoSQL.Request.Item
 
-Extends [EcoSQL.Request](https://github.com/Sleddie/EcoSQL.Request).  
-Provides DbProviderFactory extension methods to query `ICollection<TItem>`.
+Extends [EcoSQL.Request](https://github.com/Sleddie/EcoSQL.Request/tree/net10).  
+Provides `DbProviderFactory` extension methods to query `ICollection<TItem>`.
 
 ---
 ### Target frameworks:
