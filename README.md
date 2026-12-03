@@ -1,9 +1,10 @@
 # EcoSQL.Request.Item
 
+Extends [EcoSQL.Request](https://github.com/Sleddie/EcoSQL.Request).  
 Provides `DbProviderFactory` extension methods to query `ICollection<TItem>`.
 
 ---
-### Supported platforms:
+### Target frameworks:
 - .NET Standard 2.1
 
 ### Dependencies
