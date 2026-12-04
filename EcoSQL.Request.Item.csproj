@@ -4,7 +4,7 @@
     <TargetFrameworks>net5.0;netcoreapp3.0;netstandard2.1</TargetFrameworks>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>2.0</Version>
+    <Version>2.0.1</Version>
     <Authors>Sleddie</Authors>
     <Copyright>Copyright (c) 2026 Sleddie</Copyright>
     <PackageReadmeFile>README.md</PackageReadmeFile>
@@ -12,9 +12,8 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <PackageProjectUrl>https://github.com/Sleddie/EcoSQL.Request.Item</PackageProjectUrl>
-    <PackageReleaseNotes># v2.0
-Initial release as a separate package, which extends [EcoSQL.Request](https://github.com/Sleddie/EcoSQL.Request) functionality.
-.NET Standard 2.1 compatibility.</PackageReleaseNotes>
+    <PackageReleaseNotes># v2.0.1
+Added .NET Core 3.0 and .NET 5.0 to target frameworks for conditional dependencies.</PackageReleaseNotes>
     <PackageTags>sql;query;async;collection</PackageTags>
   </PropertyGroup>
 
