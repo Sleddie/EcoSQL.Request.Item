@@ -5,7 +5,9 @@ Provides `DbProviderFactory` extension methods to query `ICollection<TItem>`.
 
 ---
 ### Target frameworks:
-- .NET Standard 2.1
+- .NET Standard 2.1;
+- .NET Core 3.0;
+- .NET 5.0.
 
 ### Dependencies
 | Package | Version |
