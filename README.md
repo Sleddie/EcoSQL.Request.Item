@@ -1,3 +1,5 @@
+### The project has been changed the name. See [Sleddie/CodaQue.Request.Collections](https://github.com/Sleddie/CodaQue.Request.Collections).
+
 # EcoSQL.Request.Item
 
 Extends [EcoSQL.Request](https://github.com/Sleddie/EcoSQL.Request).  
